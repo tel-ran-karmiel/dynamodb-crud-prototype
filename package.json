@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.982.0",
+    "@aws-sdk/lib-dynamodb": "^3.982.0"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "type": "module"
+}
